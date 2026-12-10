@@ -1,8 +1,10 @@
-"""Agents vs humans one sentence: write the entry line to entry.txt."""
+"""Write the agents-vs-humans sentence to entry.txt.
+
+Craft note: take the agents' side early, then make the reason a
+volume habit humans will not copy, not a claim about clean code.
+"""
 import os
 from pathlib import Path
-
-# Direct answer, sharp thesis, specific number, hard landing.
 ENTRY = "By late 2027 agents will ship better everyday apps, not by writing cleaner code, but by testing 1,000 ugly versions overnight while humans still defend the first pretty one."
 assert len(ENTRY) <= 180
 
